@@ -1,0 +1,17 @@
+APP_TITLE = "SpellMe"
+
+WINDOW_WIDTH = 960
+WINDOW_HEIGHT = 640
+FPS = 60
+
+TOTAL_ROUNDS = 10
+STARTING_LIVES = 3
+
+DIFFICULTIES = ("easy", "medium", "hard")
+
+SCREEN_MENU = "menu"
+SCREEN_DIFFICULTY = "difficulty"
+SCREEN_GAME = "game"
+SCREEN_HISTORY = "history"
+
+MAX_TYPED_CHARS = 24
