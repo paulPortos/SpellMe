@@ -7,5 +7,23 @@
     "rounds_played": 10,
     "lives_left": 2,
     "completed_all_rounds": true
+  },
+  {
+    "played_at": "2026-04-18T18:29:18",
+    "difficulty": "easy",
+    "correct_count": 8,
+    "wrong_count": 2,
+    "rounds_played": 10,
+    "lives_left": 1,
+    "completed_all_rounds": true
+  },
+  {
+    "played_at": "2026-04-18T18:30:34",
+    "difficulty": "easy",
+    "correct_count": 8,
+    "wrong_count": 2,
+    "rounds_played": 10,
+    "lives_left": 1,
+    "completed_all_rounds": true
   }
 ]

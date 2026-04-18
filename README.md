@@ -26,7 +26,7 @@ Use one method:
 2. Or clone with Git:
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/paulPortos/SpellMe.git
 ```
 
 Then open a terminal in the project root folder.
